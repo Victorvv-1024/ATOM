@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+work_dirs/
+data/*
+!data/scannet/
+data/scannet/*
+!data/scannet/*.py
+!data/scannet/README.md
+!data/scannet/meta_data/

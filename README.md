@@ -3,7 +3,7 @@
 **AAAI 2027** · Haodi Weng, Jingyao Zheng, Lik-Hang Lee · The Hong Kong Polytechnic University
 
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-1f6feb)](#citation)
-![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?logo=arxiv&logoColor=white)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.11495-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.11495)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-ATOM--3DQA-ffd21e)](https://huggingface.co/datasets/VictorWvv/ATOM-3DQA)
 [![Checkpoint](https://img.shields.io/badge/%F0%9F%A4%97%20Checkpoint-ATOM-ffd21e)](https://huggingface.co/VictorWvv/ATOM)
 [![License](https://img.shields.io/badge/License-Apache%202.0-2ea44f)](LICENSE)
